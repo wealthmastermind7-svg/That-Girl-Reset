@@ -1,12 +1,38 @@
-// template
-const tintColorLight = "#2f95dc";
+const Colors = {
+  background: '#FDF8F4',
+  backgroundSecondary: '#F5F0EB',
+  card: '#FFFFFF',
+  cardBorder: '#EDE5DD',
+  text: '#3D3028',
+  textSecondary: '#8B7E74',
+  textMuted: '#B5A99A',
+  accent: '#C9A89A',
+  accentLight: '#E8D5CC',
+  blush: '#E8C4C4',
+  blushLight: '#F5E0E0',
+  rose: '#D4A5A5',
+  cream: '#FDF8F4',
+  warm: '#DBC4B0',
+  warmLight: '#EDE5DD',
+  success: '#9BB88D',
+  successLight: '#D4E5CB',
+  warning: '#E5C77D',
+  warningLight: '#F5EDCF',
+  error: '#D4837A',
+  tabIconDefault: '#B5A99A',
+  tint: '#C9A89A',
 
-export default {
-  light: {
-    text: "#000",
-    background: "#fff",
-    tint: tintColorLight,
-    tabIconDefault: "#ccc",
-    tabIconSelected: tintColorLight,
+  categories: {
+    health: '#9BB88D',
+    mindset: '#B8A9D4',
+    beauty: '#E8C4C4',
+    productivity: '#E5C77D',
+    social: '#A9C4D4',
+    fitness: '#C9A89A',
+    skincare: '#E8D5CC',
+    style: '#D4A5A5',
+    mental: '#B8A9D4',
   },
 };
+
+export default { light: Colors };
