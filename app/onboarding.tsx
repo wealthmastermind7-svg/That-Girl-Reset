@@ -61,13 +61,13 @@ export default function OnboardingScreen() {
       setCurrentStep(currentStep + 1);
     } else {
       setOnboardingSeen();
-      router.back();
+      router.replace('/(tabs)');
     }
   };
 
   const handleSkip = () => {
     setOnboardingSeen();
-    router.back();
+    router.replace('/(tabs)');
   };
 
   const step = STEPS[currentStep];

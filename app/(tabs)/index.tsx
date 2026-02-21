@@ -67,7 +67,7 @@ function QuickNavButton({ icon, label, onPress }: { icon: string; label: string;
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
   const router = useRouter();
-  const { currentDay, overallProgress, todayAffirmation, weeklyFocus, habits, routineTasks, hasSeenOnboarding } = useData();
+  const { currentDay, overallProgress, todayAffirmation, weeklyFocus, habits, routineTasks, hasSeenOnboarding, isLoading } = useData();
 
   const today = new Date().toISOString().split('T')[0];
   const dailyHabits = habits.filter(h => h.frequency === 'Daily');
@@ -78,10 +78,10 @@ export default function HomeScreen() {
   const topStreak = habits.reduce((max, h) => Math.max(max, getStreak(h.completions)), 0);
 
   useEffect(() => {
-    if (!hasSeenOnboarding) {
-      router.push('/onboarding');
+    if (!isLoading && !hasSeenOnboarding) {
+      router.replace('/onboarding');
     }
-  }, [hasSeenOnboarding]);
+  }, [hasSeenOnboarding, isLoading]);
 
   const webTopInset = Platform.OS === 'web' ? 67 : 0;
 
